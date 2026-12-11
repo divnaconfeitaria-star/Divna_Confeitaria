@@ -67,10 +67,10 @@ const CARDAPIO = [
           "Pastel de forno de frango",
           "Pastel de forno misto",
           "Boliviano",
-          "Quibe",
-          "Empada de carne",
-          "Pastel de forno de carne",
-          "Pastel frito de carne"
+          { nome: "Quibe", preco: 2.20 },
+          { nome: "Empada de carne", preco: 2.20 },
+          { nome: "Pastel de forno de carne", preco: 2.20 },
+          { nome: "Pastel frito de carne", preco: 2.20 }
         ]
       },
       {
@@ -78,9 +78,9 @@ const CARDAPIO = [
         preco: 2.50,
         itens: [
           "Coxinha com catupiry",
-          "Quibe com recheio de carne",
+          { nome: "Quibe com recheio de carne", preco: 2.70 },
           "Quibe com recheio de queijo",
-          "Esfirra de carne",
+          { nome: "Esfirra de carne", preco: 2.70 },
           "Esfirra de frango",
           "Enrolado de salsicha",
           "Enrolado de queijo e presunto",
@@ -88,7 +88,7 @@ const CARDAPIO = [
           "Tortelete de peito de peru",
           "Tortinha de atum",
           "Quiche de carne seca",
-          "Saltenha de carne",
+          { nome: "Saltenha de carne", preco: 2.70 },
           "Tortinha sertaneja (charque com banana frita)",
           "Tortinha tropical (peito de peru e abacaxi)",
           "Risole de peito de peru",
@@ -257,8 +257,8 @@ const CARDAPIO = [
         itens: [
           { nome: "Recheado com frango", preco: 130.00 },
           { nome: "Recheado com frango, queijo e presunto", preco: 150.00 },
-          { nome: "Recheado com atum, queijo e cream cheese", preco: 170.00 },
-          { nome: "Recheado com frango, queijo, cream cheese e peito de peru", preco: 180.00 }
+          { nome: "Recheado com atum, queijo e cream cheese", preco: 180.00 },
+          { nome: "Recheado com frango, queijo, cream cheese e peito de peru", preco: 200.00 }
         ]
       }
     ]
