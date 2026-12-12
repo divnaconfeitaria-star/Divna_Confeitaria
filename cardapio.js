@@ -66,7 +66,7 @@ const CARDAPIO = [
           "Pastel frito misto",
           "Pastel de forno de frango",
           "Pastel de forno misto",
-          "Boliviano",
+          { nome: "Boliviano", preco: 2.20 },
           { nome: "Quibe", preco: 2.20 },
           { nome: "Empada de carne", preco: 2.20 },
           { nome: "Pastel de forno de carne", preco: 2.20 },
